@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "id": "toolbox-profile",
+  "title": "Wi-Fi 诊断配置",
+  "version": 1,
+  "diagnosticTitle": "Wi-Fi 诊断与原文",
+  "fields": [
+    "wifi.ssid", "wifi.bssid", "wifi.mac", "wifi.interface",
+    "wifi.frequency", "wifi.rssi", "wifi.linkSpeed", "wifi.standard",
+    "wifi.txSpeed", "wifi.rxSpeed", "wifi.ipv4", "wifi.ipv6",
+    "wifi.prefixLength", "wifi.gateway", "wifi.dns"
+  ]
+}

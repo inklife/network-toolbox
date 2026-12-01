@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "network-details",
+  "title": "网关与 DNS",
+  "version": 1,
+  "fields": [
+    "wifi.interface",
+    "wifi.ipv4",
+    "wifi.prefixLength",
+    "wifi.gateway",
+    "wifi.dns",
+    "wifi.ipv6"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "adb-tcp-profile",
+  "title": "ADB TCP 模块配置",
+  "version": 2,
+  "port": 5555,
+  "adbTitle": "ADB TCP",
+  "description": "切换需要 root 授权",
+  "persistenceHint": "重启后保留 TCP 状态"
+}

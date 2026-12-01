@@ -1,0 +1,34 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="cn.local.networktoolbox" android:versionCode="13" android:versionName="1.3.7">
+    <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="35"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+
+    <application android:label="网络工具箱" android:icon="@drawable/ic_toolbox"
+        android:allowBackup="false" android:supportsRtl="true"
+        android:theme="@style/ToolboxTheme">
+        <provider android:name=".UpdateProvider" android:exported="true"
+            android:authorities="cn.local.networktoolbox.updates"
+            android:permission="android.permission.DUMP"/>
+        <provider android:name=".WifiDiagnosticsProvider" android:exported="true"
+            android:authorities="cn.local.networktoolbox.wifi"
+            android:grantUriPermissions="false"/>
+        <activity android:name=".WifiAccessActivity" android:exported="true">
+            <intent-filter>
+                <action android:name="cn.local.networktoolbox.action.REQUEST_WIFI_ACCESS"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:name=".MainActivity" android:exported="true"
+            android:enableOnBackInvokedCallback="true"
+            android:configChanges="orientation|screenSize|keyboardHidden">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

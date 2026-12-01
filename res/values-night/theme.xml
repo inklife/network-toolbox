@@ -1,0 +1,28 @@
+<resources>
+    <color name="surface">#13141C</color>
+    <color name="surface_card">#1D1E28</color>
+    <color name="surface_container">#22232F</color>
+    <color name="on_surface">#E6E6F1</color>
+    <color name="on_surface_variant">#C7C7D7</color>
+    <color name="primary">#BEC2FF</color>
+    <color name="on_primary">#232C83</color>
+    <color name="primary_container">#32396F</color>
+    <color name="on_primary_container">#E2E3FF</color>
+    <color name="outline">#9192A5</color>
+    <color name="outline_variant">#434454</color>
+    <color name="disabled_container">#292A38</color>
+    <color name="disabled_text">#A3A4B5</color>
+    <color name="state_layer">#34BEC2FF</color>
+    <color name="on_button_state_layer">#33232C83</color>
+    <color name="indicator_on">#74DBA3</color>
+    <color name="indicator_pending">#F6C674</color>
+    <style name="ToolboxTheme" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:colorAccent">@color/primary</item>
+        <item name="android:windowBackground">@color/surface</item>
+        <item name="android:statusBarColor">@color/surface</item>
+        <item name="android:navigationBarColor">@color/surface_container</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+</resources>
